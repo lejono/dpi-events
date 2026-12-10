@@ -349,6 +349,21 @@ URL:https://www.ucl.ac.uk/mathematical-physical-sciences/events/2026/dec/me
  d-11
 END:VEVENT
 BEGIN:VEVENT
+UID:c28a35c998ece4ad4b05@dpi-events.postquantum.space
+DTSTAMP:20261210T124505Z
+DTSTART:20261215T140000Z
+DTEND:20261215T150000Z
+SUMMARY:A relativistic gravitisation of quantum theory?
+LOCATION:DPI Hub\, Room G23\, Kathleen Lonsdale Building\, Gower Place\, Lo
+ ndon
+DESCRIPTION:Samuel Fedida (DAMTP\, University of Cambridge) gives a seminar
+  on Tuesday 15 December 2026\, 14:00 to 15:00\, in the DPI Hub\, Room G23\
+ , and on Zoom.\n\nhttps://www.ucl.ac.uk/mathematical-physical-sciences/eve
+ nts/2026/dec/relativistic-gravitisation-quantum-theory
+URL:https://www.ucl.ac.uk/mathematical-physical-sciences/events/2026/dec/re
+ lativistic-gravitisation-quantum-theory
+END:VEVENT
+BEGIN:VEVENT
 UID:1f3421020d7987ae5a1e@dpi-events.postquantum.space
 DTSTAMP:20261106T174511Z
 DTSTART:20261216T123000Z
